@@ -30,3 +30,8 @@ Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte es
 * HTML5 (HTML, CSS, JS)
 * PHP
 
+
+### Santiago Lozano
+
+
+### Andrés Gomes
